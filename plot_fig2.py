@@ -11,7 +11,7 @@ rows = list(csv.DictReader(open(OUT / "results.csv")))
 noises = sorted({int(r["noise"]) for r in rows})
 random.seed(0)
 
-fig, axs = plt.subplots(1, 2, figsize=(11, 4.5), sharey=True)
+fig, axs = plt.subplots(1, 2, figsize=(11, 4.5), sharex=True, sharey=True)
 for ax, name in zip(axs, ["NORMAL", "BRADYCARDIA"]):
     means = []
     for i, n in enumerate(noises):
