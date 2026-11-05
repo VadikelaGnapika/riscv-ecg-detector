@@ -1,0 +1,41 @@
+finished noise level 16
+finished noise level 64
+finished noise level 128
+finished noise level 160
+finished noise level 192
+finished noise level 224
+finished noise level 256
+
+noise  scenario      mean|err| bpm   miss%   first HR (s)   alarm ok%
+   16  NORMAL          0.00 +- 0.00     0.0     2.00         100.0
+   16  TACHYCARDIA     0.24 +- 0.12     0.0     1.00         100.0
+   16  BRADYCARDIA     0.24 +- 0.26     0.0     4.00         100.0
+   16  FEVER           0.00 +- 0.00     0.0     2.00         100.0
+   64  NORMAL          0.00 +- 0.00     0.0     2.00         100.0
+   64  TACHYCARDIA     0.27 +- 0.20     0.0     1.00         100.0
+   64  BRADYCARDIA     0.17 +- 0.17     0.0     4.00         100.0
+   64  FEVER           0.00 +- 0.00     0.0     2.00         100.0
+  128  NORMAL          0.00 +- 0.00     0.0     2.00         100.0
+  128  TACHYCARDIA     0.24 +- 0.20     0.0     1.00         100.0
+  128  BRADYCARDIA     0.22 +- 0.23     0.0     4.00         100.0
+  128  FEVER           0.00 +- 0.00     0.0     2.00         100.0
+  160  NORMAL          0.00 +- 0.00     0.0     2.00         100.0
+  160  TACHYCARDIA     0.23 +- 0.18     0.0     1.00         100.0
+  160  BRADYCARDIA     0.34 +- 0.27     0.0     4.00         100.0
+  160  FEVER           0.00 +- 0.00     0.0     2.00         100.0
+  192  NORMAL          0.00 +- 0.00     0.0     2.00         100.0
+  192  TACHYCARDIA     0.31 +- 0.20     0.0     1.00         100.0
+  192  BRADYCARDIA     0.45 +- 1.03     0.0     3.90         100.0
+  192  FEVER           0.00 +- 0.00     0.0     2.00         100.0
+  224  NORMAL          0.26 +- 0.90     0.0     1.85         100.0
+  224  TACHYCARDIA     0.31 +- 0.21     0.0     1.00         100.0
+  224  BRADYCARDIA     1.16 +- 3.80     0.0     3.90          95.0
+  224  FEVER           0.26 +- 0.90     0.0     1.90         100.0
+  256  NORMAL          0.72 +- 2.33     0.0     2.00         100.0
+  256  TACHYCARDIA     0.19 +- 0.18     0.0     1.00         100.0
+  256  BRADYCARDIA     1.94 +- 3.12     0.0     3.65          95.0
+  256  FEVER           0.52 +- 2.21     0.0     2.00         100.0
+
+Instructions per sample: worst = 73, mean = 31.2  (140 runs)
+
+Saved to /home/gnapika/healthsoc/results

@@ -103,7 +103,7 @@ for ax, (k, name) in zip(axs, [(0, "NORMAL"), (2, "BRADYCARDIA")]):
         if pk < 1500: ax.axvline(pk/250, color="red", ls="--", lw=0.8,
                                  label="detected R-peak" if i == 0 else None)
     ax.set_title(f"{name} (true {TRUE[name]} bpm)"); ax.set_ylabel("ADC counts")
-    ax.legend(loc="upper right")
+    ax.set_xlim(-0.2, 7.6); ax.legend(loc="upper right")
 axs[1].set_xlabel("Time (s)")
 fig.tight_layout(); fig.savefig(OUT / "fig_ecg_peaks.png", dpi=200)
 print("\nSaved to", OUT)
